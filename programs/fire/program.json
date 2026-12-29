@@ -1,0 +1,88 @@
+{
+	"id": "fire",
+	"name": "SAEngine Fire",
+	"version": "0.1.0",
+	"product": {
+		"nameShort": "SAEngine Fire",
+		"nameLong": "SAEngine Fire",
+		"applicationName": "saengine-fire",
+		"dataFolderName": ".saengine-fire",
+		"sharedDataFolderName": ".saengine-fire-shared",
+		"serverApplicationName": "saengine-fire-server",
+		"serverDataFolderName": ".saengine-fire-server",
+		"tunnelApplicationName": "saengine-fire-tunnel",
+		"urlProtocol": "saengine-fire",
+		"win32MutexName": "saengine-fire",
+		"win32DirName": "SAEngine Fire",
+		"win32NameVersion": "SAEngine Fire",
+		"win32RegValueName": "SAEngineFire",
+		"win32AppUserModelId": "SAEngine.Fire",
+		"win32ShellNameShort": "SAEngine Fire",
+		"win32TunnelServiceMutex": "saengine-fire-tunnelservice",
+		"win32TunnelMutex": "saengine-fire-tunnel",
+		"win32x64AppId": "{{B3A5AC62-9E57-4044-AD3E-7F6C723515A8}",
+		"win32arm64AppId": "{{91496B2C-4FD8-4C25-A653-2322D70607F3}",
+		"win32x64UserAppId": "{{E7053088-EBAC-4DC1-B0F4-6D48A4D07F11}",
+		"win32arm64UserAppId": "{{9BC54B85-6724-407B-88EC-55892F8863CC}",
+		"darwinBundleIdentifier": "org.saengine.fire",
+		"linuxDesktopName": "org.saengine.SAEngineFire",
+		"linuxIconName": "saengine-fire",
+		"licenseUrl": "https://github.com/Prince-Khan-workspace/saengine-fire/blob/main/LICENSE",
+		"serverLicenseUrl": "https://github.com/Prince-Khan-workspace/saengine-fire/blob/main/LICENSE",
+		"reportIssueUrl": "https://github.com/Prince-Khan-workspace/saengine-fire/issues/new",
+		"saengineProgram": {
+			"id": "fire",
+			"name": "SAEngine Fire",
+			"parts": [],
+			"homePart": "mep",
+			"mayEdit": {
+				"mep": ["fire", "storyUses", "openings"]
+			}
+		},
+		"saengineUpdate": {
+			"releasesUrl": "https://api.github.com/repos/Prince-Khan-workspace/saengine-fire/releases?per_page=20",
+			"setupName": "SAEngine-Fire"
+		},
+		"saengineSetup": {
+			"homeUrl": "https://github.com/Prince-Khan-workspace/saengine-fire",
+			"fileTypes": false
+		}
+	},
+	"python": {
+		"project": "pyproject.toml",
+		"modules": [
+			"saengine.rpc.server",
+			"saengine.rpc.shared",
+			"saengine.rpc.programs.fire",
+			"saengine.store.service",
+			"saengine.library.mep",
+			"saengine.fire.summary",
+			"saengine.plumbing.tanks",
+			"opensees_studio.core",
+			"pydantic",
+			"pygls",
+			"numpy",
+			"shapely",
+			"pyproj",
+			"dulwich",
+			"wntr",
+			"networkx",
+			"openseespy.opensees",
+			"h5py"
+		]
+	},
+	"viewers": [],
+	"extensions": [
+		"configuration-editing",
+		"json",
+		"json-language-features",
+		"markdown-basics",
+		"markdown-language-features",
+		"media-preview",
+		"saengine-language-pack-bn",
+		"search-result",
+		"theme-defaults",
+		"theme-saengine",
+		"theme-seti"
+	]
+}
